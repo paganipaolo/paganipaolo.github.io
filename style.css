@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+body{
+    background-color: lightseagreen;
+}
+
+h1{text-align: center;
+    font-size: 100px;}
+
+h2{
+    margin-left: 10px;
+    font-size: 60px;
+    margin-top: 20px;
+}
+
+#titolo2{
+    font-size: 50;
+    color: lightslategray;
+}
+
+#introduzione{
+    margin-top: 15px;
+    margin-left: 35px;
+    font-size: 30px;
+}
+
+#body2{
+    background-color:lightblue;
+}
+
+#jordan1introduzione{
+    margin-top: 100px;
+    text-align: center;
+}
+
+#titolojordan1{
+    font-size: 60px;
+    margin-top: 100px;
+}
+
+#descrizionej1{
+    font-size: 40px;
+    margin-top: 150px;
+    color: darkblue;
+}
+
+#foto2j1{
+    margin-top: 200px;
+}
+
+#foto3j1{
+    margin-top: 200px;
+    display: flex;
+}
+
+#descrizione2j1{
+    font-size: 30px;
+    margin-left: 200px;
+    margin-top: 200px;
+    color: darkblue;
+}
+
+#foto1j11{
+    text-align: center;
+}
+
+#descizione1j11{
+    font-size: 40px;
+    margin-top: 50px;
+    color : lightslategray;
+}
+
+#body1{
+    background-color: darkred;
+}
+
+#foto1dunk{
+    text-align: center;
+}
+
+#titolo3{
+    color: bisque;
+}
+
+#descizionedunk{
+    font-size: 30px;
+    color: bisque;
+}
